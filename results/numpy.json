@@ -1,0 +1,7 @@
+{
+  "parameters": 235146,
+  "val_accuracy": 0.8972,
+  "test_accuracy": 0.8854,
+  "f1_macro": 0.8850888375633235,
+  "recall_macro": 0.8854
+}
