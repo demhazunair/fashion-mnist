@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fmnist"
+version = "0.1.0"
+requires-python = ">=3.9"
+dependencies = ["numpy", "torch", "matplotlib", "scikit-learn", "pillow"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools]
+packages = ["fmnist"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
